@@ -1,0 +1,44 @@
+{
+  "name": "digital-tools-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "typecheck": "tsc --noEmit",
+    "build:apk": "eas build --platform android --profile preview",
+    "build:prod": "eas build --platform all --profile production"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^5.0.1",
+    "@tanstack/react-query": "^5.76.1",
+    "expo": "~53.0.0",
+    "expo-clipboard": "~7.1.5",
+    "expo-constants": "~17.1.5",
+    "expo-device": "~7.1.4",
+    "expo-linking": "~7.1.5",
+    "expo-network": "~7.1.5",
+    "expo-print": "~14.1.4",
+    "expo-router": "~5.1.11",
+    "expo-secure-store": "~14.2.3",
+    "expo-sharing": "~13.1.5",
+    "expo-status-bar": "~2.2.3",
+    "lucide-react-native": "^0.511.0",
+    "query-string": "^7.1.3",
+    "react": "19.0.0",
+    "react-hook-form": "^7.56.4",
+    "react-native": "0.79.6",
+    "react-native-safe-area-context": "5.4.0",
+    "react-native-screens": "~4.11.1",
+    "react-native-svg": "15.11.2",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@types/react": "~19.0.10",
+    "typescript": "~5.8.3"
+  }
+}
